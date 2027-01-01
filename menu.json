@@ -1,0 +1,288 @@
+{
+  "restaurant": {
+    "id": 12,
+    "name": "Satyam Restaurant",
+    "slug": "satyam-demo-restaurant",
+    "code": "SATYAMDEMO",
+    "tagline": "The Best Quality • Digital QR Menu Showcase",
+    "contact_phone": "+918887647358",
+    "contact_email": "satyamsethlabs@gmail.com",
+    "whatsapp_number": "+918887647358",
+    "address": "101 Culinary Street, Gomti Nagar, Lucknow",
+    "google_map_link": "https://maps.google.com/?q=Lucknow",
+    "google_map_embed_link": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d227821.9871042181!2d80.77769994999999!3d26.8489028!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x399bfd991f32b16b%3A0x93ccba8909978be7!2sLucknow%2C%20Uttar%20Pradesh!5e0!3m2!1sen!2sin!4v1700000000000",
+    "food_type": "BOTH",
+    "logo_url": "./images/satyam-demo-restaurant-logo_jfloYot.png",
+    "favicon_url": "./images/satyam-demo-restaurant-favicon.png",
+    "proprietor_name": "Satyam Seth",
+    "proprietor_photo_url": "https://dinelab.pythonanywhere.com/media/restaurant/proprietor/satyam-demo-restaurant-proprietor_PCKuS9j.png",
+    "cover_image_url": "./images/satyam-demo-restaurant-cover-1_NkFm3ww.png",
+    "cover_images": [
+      {
+        "id": 50,
+        "image_url": "./images/satyam-demo-restaurant-cover-1_NkFm3ww_1.png",
+        "title": "Crafted Fresh Every Day",
+        "description": "Authentic flavors served hot with zero-commission table ordering",
+        "sequence_number": 1
+      },
+      {
+        "id": 51,
+        "image_url": "./images/satyam-demo-restaurant-cover-2_j3EZy02.png",
+        "title": "Scan, Browse & Order Instantly",
+        "description": "Direct WhatsApp & Telegram kitchen alerts from your table",
+        "sequence_number": 2
+      },
+      {
+        "id": 52,
+        "image_url": "./images/satyam-demo-restaurant-cover-3_A1t6yR4.png",
+        "title": "Weekend Specials & Combos",
+        "description": "Use code WELCOME15 for 15% off your first dine-in order",
+        "sequence_number": 3
+      }
+    ],
+    "timezone": "Asia/Kolkata",
+    "business_hours": {
+      "monday": {
+        "open": "11:00",
+        "close": "23:00"
+      },
+      "tuesday": {
+        "open": "11:00",
+        "close": "23:00"
+      },
+      "wednesday": {
+        "open": "11:00",
+        "close": "23:00"
+      },
+      "thursday": {
+        "open": "11:00",
+        "close": "23:00"
+      },
+      "friday": {
+        "open": "11:00",
+        "close": "23:30"
+      },
+      "saturday": {
+        "open": "11:00",
+        "close": "23:30"
+      },
+      "sunday": {
+        "open": "12:00",
+        "close": "22:30"
+      }
+    },
+    "social_links": {
+      "website": "https://labs.satyamseth.com/",
+      "instagram": "https://www.instagram.com/satyamsethlabs",
+      "facebook": "https://www.facebook.com/satyamsethlabs",
+      "youtube": "https://www.youtube.com/@satyamsethlabs"
+    },
+    "dump_assets": true,
+    "telegram_notification": true,
+    "table_service": true
+  },
+  "theme": {
+    "name": "VIBRANT",
+    "settings": {
+      "accent": "#f43f5e",
+      "mode": "light"
+    }
+  },
+  "categories": [
+    {
+      "id": 83,
+      "name": "Signature Starters",
+      "display_order": 1,
+      "items": [
+        {
+          "id": 187,
+          "name": "Crispy Chilli Baby Corn",
+          "description": "Wok-tossed baby corn glazed in tangy garlic chilli sauce.",
+          "price": "220.00",
+          "image_url": "./images/satyam-demo-restaurant-item-1-2_V0N2wAu.png",
+          "food_type": "VEG",
+          "tags": [
+            "Spicy",
+            "Best Seller"
+          ],
+          "is_available": true
+        },
+        {
+          "id": 186,
+          "name": "Paneer Tikka Angara",
+          "description": "Char-grilled cottage cheese marinated in smoky spiced yogurt.",
+          "price": "260.00",
+          "image_url": "./images/satyam-demo-restaurant-item-1-1_7mKFE3G.png",
+          "food_type": "VEG",
+          "tags": [
+            "Chef's Special",
+            "Gluten-Free"
+          ],
+          "is_available": true
+        },
+        {
+          "id": 188,
+          "name": "Tandoori Chicken Tikka",
+          "description": "Tender boneless chicken roasted in clay oven with mint chutney.",
+          "price": "320.00",
+          "image_url": "./images/satyam-demo-restaurant-item-1-3_8PhLAoP.png",
+          "food_type": "NON_VEG",
+          "tags": [
+            "High Protein",
+            "Chef's Special"
+          ],
+          "is_available": true
+        }
+      ]
+    },
+    {
+      "id": 84,
+      "name": "Main Course",
+      "display_order": 2,
+      "items": [
+        {
+          "id": 191,
+          "name": "Butter Chicken",
+          "description": "Classic charcoal-roasted chicken in creamy spiced makhani sauce.",
+          "price": "360.00",
+          "image_url": "./images/satyam-demo-restaurant-item-2-3_d6AAFkl.png",
+          "food_type": "NON_VEG",
+          "tags": [
+            "Best Seller"
+          ],
+          "is_available": true
+        },
+        {
+          "id": 190,
+          "name": "Dal Makhani",
+          "description": "Slow-cooked black lentils finished with cream and white butter.",
+          "price": "250.00",
+          "image_url": "./images/satyam-demo-restaurant-item-2-2_hD3vmtR.png",
+          "food_type": "VEG",
+          "tags": [
+            "Signature"
+          ],
+          "is_available": true
+        },
+        {
+          "id": 189,
+          "name": "Paneer Butter Masala",
+          "description": "Rich velvety tomato-cashew gravy simmered with soft paneer cubes.",
+          "price": "290.00",
+          "image_url": "./images/satyam-demo-restaurant-item-2-1_YKsx8Bt.png",
+          "food_type": "VEG",
+          "tags": [
+            "Best Seller"
+          ],
+          "is_available": true
+        }
+      ]
+    },
+    {
+      "id": 85,
+      "name": "Breads & Rice",
+      "display_order": 3,
+      "items": [
+        {
+          "id": 193,
+          "name": "Butter Garlic Naan",
+          "description": "Fluffy tandoori naan brushed with roasted garlic and butter.",
+          "price": "70.00",
+          "image_url": "./images/satyam-demo-restaurant-item-3-1_ndZkNV0.png",
+          "food_type": "VEG",
+          "tags": [
+            "Best Seller"
+          ],
+          "is_available": true
+        },
+        {
+          "id": 194,
+          "name": "Subz Dum Biryani",
+          "description": "Aromatic saffron basmati rice slow-cooked with seasonal vegetables.",
+          "price": "280.00",
+          "image_url": "./images/satyam-demo-restaurant-item-3-2_RsHuvlW.png",
+          "food_type": "VEG",
+          "tags": [
+            "Gluten-Free"
+          ],
+          "is_available": true
+        }
+      ]
+    },
+    {
+      "id": 86,
+      "name": "Beverages & Desserts",
+      "display_order": 4,
+      "items": [
+        {
+          "id": 195,
+          "name": "Fresh Mint Lime Cooler",
+          "description": "Chilled sparkling limeade infused with muddled garden mint.",
+          "price": "110.00",
+          "image_url": "./images/satyam-demo-restaurant-item-4-1_1AgysR1.png",
+          "food_type": "VEG",
+          "tags": [
+            "Refreshing",
+            "Vegan"
+          ],
+          "is_available": true
+        },
+        {
+          "id": 196,
+          "name": "Sizzling Chocolate Brownie",
+          "description": "Warm walnut brownie served with vanilla bean ice cream.",
+          "price": "190.00",
+          "image_url": "./images/satyam-demo-restaurant-item-4-2_DgxFJ1Q.png",
+          "food_type": "VEG",
+          "tags": [
+            "Sweet"
+          ],
+          "is_available": true
+        }
+      ]
+    }
+  ],
+  "gallery": [
+    {
+      "id": 69,
+      "image_url": "./images/satyam-demo-restaurant-gallery-4_R5nvjef.png",
+      "caption": "Cozy Family Seating Area"
+    },
+    {
+      "id": 68,
+      "image_url": "./images/satyam-demo-restaurant-gallery-3_sXSRNj9.png",
+      "caption": "Signature Platter Presentation"
+    },
+    {
+      "id": 67,
+      "image_url": "./images/satyam-demo-restaurant-gallery-2_dgt3RUu.png",
+      "caption": "Chef's Live Kitchen Counter"
+    },
+    {
+      "id": 66,
+      "image_url": "./images/satyam-demo-restaurant-gallery-1_8Oz90HA.png",
+      "caption": "Warm Evening Dining Ambience"
+    }
+  ],
+  "offers": [
+    {
+      "id": 51,
+      "title": "Weekend Family Feast 20% OFF",
+      "description": "Enjoy 20% off on combo platters every Saturday and Sunday.",
+      "discount_percentage": "20.00",
+      "coupon_code": "WEEKEND20",
+      "image_url": "./images/satyam-demo-restaurant-offer-2_Jj31g0T.png"
+    },
+    {
+      "id": 50,
+      "title": "Welcome 15% OFF",
+      "description": "Flat 15% discount on your first digital menu order above ₹499.",
+      "discount_percentage": "15.00",
+      "coupon_code": "WELCOME15",
+      "image_url": "./images/satyam-demo-restaurant-offer-1_3APMowA.png"
+    }
+  ],
+  "auth_token": "bf32836f228d5723ce25be478f87bf45a7531e4d",
+  "api_base_url": "https://dinelab.pythonanywhere.com",
+  "template_version": "v0.1.10"
+}
